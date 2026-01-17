@@ -8,7 +8,7 @@ export function Player() {
     const [keys, setKeys] = useState({})
 
     // Load Basket Texture
-    const texture = useLoader(TextureLoader, '/images/basket.png')
+    const texture = useLoader(TextureLoader, './images/basket.png')
 
     // Player state
     const speed = 0.15 // Slightly faster for better feel
